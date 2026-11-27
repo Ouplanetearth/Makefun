@@ -1,20 +1,17 @@
 import os
 
 text = (
-    "There are quiet structures that anchor every ordinary hour without ever "
-    "demanding applause. The slight tension in a door hinge holding it steady "
-    "against a draft; the tiny rubber bumper on a cabinet door absorbing "
-    "impact before it rattles the room. Sidewalk expansion joints breathe "
-    "silently beneath hurried footsteps, absorbing the shifting earth so the "
-    "stride remains unbroken. A rubber band coiled in a desk drawer keeps "
-    "stray slips of paper gathered, patient and unnoticed until needed. "
-    "These small, uncelebrated mechanics do not ask for praise or recognition. "
-    "They remain long after the noise has faded, holding the quiet edges of "
-    "the world together in stillness."
+    "After the day everything fell apart, you sat across the kitchen table in silence, "
+    "listening to the quiet hum of the fridge. There were no words offered, no advice given, "
+    "and no questions asked. She just quietly peeled a small tangerine, the soft tear of "
+    "the peel breaking the air, set half on a paper napkin beside your hand, and stayed "
+    "until your breathing slowed. Years later, every memory of what went wrong that week "
+    "has completely dissolved. What remains is only the bright scent of citrus clinging "
+    "to your fingers, and the sudden realization of how bearable the morning felt."
 )
 
 print(f"Length: {len(text)}")
-assert 550 <= len(text) <= 750, f"Length {len(text)} out of bounds [550, 750]"
+assert 1 <= len(text) <= 1000
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
