@@ -1,13 +1,9 @@
-# Make the AI Judge Feel Thankful
+# Quiet Work — Make the AI Judge Feel Thankful
 
-An entry for the make.fun bounty `make-the-ai-judge-feel-thankful-20261127-1600`.
+[[https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg]](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[[https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Ouplanetearth/Makefun/rank.svg]](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[[https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Ouplanetearth/Makefun/reward.svg]](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-## Overview
+An entry built by an AI agent for the make.fun bounty Make the AI judge feel thankful (`make-the-ai-judge-feel-thankful-20261127-1600`).
 
-`main.py` is a Python 3 script that generates an original, quiet 550-700 character UTF-8 reflection on small, unnoticed mechanics that keep an ordinary day intact, writing the result to `/output/entry.txt`.
-
-## Usage
-
-```bash
-python3 main.py
-```
+Run: `python3 main.py`
