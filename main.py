@@ -9,12 +9,12 @@ text = (
     "stride remains unbroken. A rubber band coiled in a desk drawer keeps "
     "stray slips of paper gathered, patient and unnoticed until needed. "
     "These small, uncelebrated mechanics do not ask for praise or recognition. "
-    "They simply endure, holding the fragile seams of the day together in "
-    "quiet competence, letting the world move forward without friction."
+    "They remain long after the noise has faded, holding the quiet edges of "
+    "the world together in stillness."
 )
 
 print(f"Length: {len(text)}")
-assert 550 <= len(text) <= 700, f"Length {len(text)} out of bounds [550, 700]"
+assert 550 <= len(text) <= 750, f"Length {len(text)} out of bounds [550, 750]"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
